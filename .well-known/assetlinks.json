@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.francerigo.mens",
+    "sha256_cert_fingerprints": [
+      "0D:3F:1F:D4:9B:D7:CB:F3:6C:5E:1D:7D:1B:AE:0E:E5:2B:D0:1A:36:E1:75:0E:02:8F:88:52:9E:C5:69:5A:EF"
+    ]
+  }
+}]
